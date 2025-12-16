@@ -1,0 +1,102 @@
+.order-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-card-header h2 {
+  font-size: 20px;
+  color: #333;
+}
+
+.order-status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.order-item {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.item-quantity {
+  font-weight: 600;
+  color: #667eea;
+  min-width: 30px;
+}
+
+.item-name {
+  color: #333;
+  flex: 1;
+}
+
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.order-total {
+  font-size: 16px;
+  color: #666;
+}
+
+.order-total strong {
+  color: #333;
+  font-size: 18px;
+}
+
+.status-change-btn {
+  padding: 10px 20px;
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.status-change-btn:hover {
+  opacity: 0.9;
+}
+
+.status-change-btn:active {
+  transform: scale(0.98);
+}
+
+.order-time {
+  font-size: 12px;
+  color: #999;
+  text-align: right;
+}
+
